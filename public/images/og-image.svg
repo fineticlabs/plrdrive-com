@@ -1,0 +1,34 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0F172A"/>
+
+  <!-- Gradient overlay -->
+  <rect width="1200" height="630" fill="url(#gradient)" opacity="0.5"/>
+
+  <!-- Lightning Bolt Circle Icon -->
+  <circle cx="600" cy="220" r="80" fill="#0F172A" stroke="#3B82F6" stroke-width="4"/>
+  <path d="M620 160L580 230H610L590 290L630 220H600L620 160Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- PLR DRIVE Text -->
+  <text x="600" y="360" font-family="Inter, system-ui, sans-serif" font-size="64" font-weight="700" fill="white" text-anchor="middle" letter-spacing="2">PLR DRIVE</text>
+
+  <!-- Tagline -->
+  <text x="600" y="420" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="400" fill="#94A3B8" text-anchor="middle">Premium PLR Content for Modern Entrepreneurs</text>
+
+  <!-- Subtitle -->
+  <text x="600" y="470" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="400" fill="#64748B" text-anchor="middle">Ready-to-rebrand digital products that save you time</text>
+
+  <!-- Bottom accent line -->
+  <rect x="500" y="520" width="200" height="4" rx="2" fill="#3B82F6"/>
+
+  <!-- URL -->
+  <text x="600" y="580" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="500" fill="#64748B" text-anchor="middle">plrdrive.com</text>
+
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1200" y2="630">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+</svg>

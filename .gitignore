@@ -1,8 +1,6 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
+# Dependencies
+node_modules/
+.pnp
 .pnp.*
 .yarn/*
 !.yarn/patches
@@ -10,32 +8,77 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
-/coverage
+# Next.js
+.next/
+out/
+build/
+.swc/
 
-# next.js
-/.next/
-/out/
+# Testing
+coverage/
+.nyc_output/
 
-# production
-/build
+# Environment files
+.env
+.env.*
+!.github/.env.example
 
-# misc
+# IDE & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
 .DS_Store
-*.pem
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
 
-# debug
+# Debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+logs/
+*.log
 
-# env files (can opt-in for committing if needed)
-.env*
-
-# vercel
-.vercel
-
-# typescript
+# TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Deployment
+.vercel
+.netlify
+.cloudflare
+
+# Misc
+*.pem
+*.key
+*.cert
+
+# Build artifacts
+dist/
+*.tgz
+
+# Cache
+.cache/
+.turbo/
+.eslintcache
+.stylelintcache
+
+# Local dev
+*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Sentry
+.sentryclirc
+
+# Temporary files
+tmp/
+temp/
