@@ -1,0 +1,8 @@
+<svg width="240" height="60" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Lightning Bolt Circle Icon - Monochrome -->
+  <circle cx="30" cy="30" r="28" fill="transparent" stroke="#0F172A" stroke-width="2"/>
+  <path d="M35 15L22 32H30L25 45L38 28H30L35 15Z" fill="#0F172A" stroke="#0F172A" stroke-width="1.5" stroke-linejoin="round"/>
+  
+  <!-- PLR DRIVE Text - Monochrome -->
+  <text x="70" y="38" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#0F172A" letter-spacing="0.5">PLR DRIVE</text>
+</svg>

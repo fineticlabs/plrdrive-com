@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLR DRIVE - Brand Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-navy': '#0F172A',
+                        'brand-blue': '#3B82F6',
+                        'brand-emerald': '#10B981',
+                        'brand-amber': '#F59E0B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+    
+    <!-- Header/Navigation -->
+    <header class="bg-brand-navy text-white py-4 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="32" cy="32" r="30" fill="#0F172A" stroke="#3B82F6" stroke-width="2"/>
+                        <path d="M38 18L24 36H33L27 50L41 32H33L38 18Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="text-2xl font-bold tracking-wide">PLR DRIVE</span>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="hover:text-brand-blue transition-colors">Products</a>
+                    <a href="#" class="hover:text-brand-blue transition-colors">Categories</a>
+                    <a href="#" class="hover:text-brand-blue transition-colors">Blog</a>
+                    <a href="#" class="hover:text-brand-blue transition-colors">About</a>
+                </nav>
+                
+                <!-- CTA -->
+                <button class="bg-brand-blue hover:bg-blue-600 text-white font-semibold px-6 py-2 rounded-lg transition-all duration-200 hover:shadow-lg">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-brand-navy to-slate-800 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                    Premium PLR Content for Modern Entrepreneurs
+                </h1>
+                <p class="text-xl text-slate-300 mb-8 leading-relaxed">
+                    Ready-to-rebrand digital products that save you time. High-quality ebooks, templates, and courses you can sell as your own.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-brand-blue hover:bg-blue-600 text-white font-semibold px-8 py-4 rounded-lg transition-all duration-200 hover:shadow-lg text-lg">
+                        Browse Products
+                    </button>
+                    <button class="bg-transparent border-2 border-white hover:bg-white hover:text-brand-navy text-white font-semibold px-8 py-4 rounded-lg transition-all duration-200 text-lg">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-brand-navy text-center mb-12">Why Choose PLR DRIVE?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gradient-to-br from-slate-50 to-slate-100 rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-brand-blue rounded-xl flex items-center justify-center mb-4">
+                        <span class="text-3xl">⚡</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-brand-navy mb-3">Instant Access</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Download your PLR products immediately after purchase. No waiting, no delays.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-gradient-to-br from-slate-50 to-slate-100 rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-brand-blue rounded-xl flex items-center justify-center mb-4">
+                        <span class="text-3xl">✏️</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-brand-navy mb-3">Fully Editable</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Modify, rebrand, and customize all content to perfectly match your brand.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-gradient-to-br from-slate-50 to-slate-100 rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 bg-brand-blue rounded-xl flex items-center justify-center mb-4">
+                        <span class="text-3xl">💰</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold text-brand-navy mb-3">Resell Rights</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Full PLR rights included. Sell as your own and keep 100% of the profit.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="text-4xl font-bold text-brand-navy">Featured Products</h2>
+                <a href="#" class="text-brand-blue font-semibold hover:underline">View All →</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Product Card 1 -->
+                <div class="group bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:shadow-lg hover:border-brand-blue transition-all duration-300">
+                    <div class="absolute top-3 right-3">
+                        <span class="px-2 py-1 bg-gradient-to-r from-brand-emerald to-emerald-600 text-white text-xs font-bold uppercase rounded">New</span>
+                    </div>
+                    
+                    <div class="w-full h-48 bg-slate-100 rounded-lg mb-4 flex items-center justify-center">
+                        <span class="text-6xl">📄</span>
+                    </div>
+
+                    <div class="flex items-center gap-2 mb-2">
+                        <span class="text-xs text-brand-blue font-medium uppercase">Marketing</span>
+                        <span class="text-slate-400">•</span>
+                        <span class="text-xs text-slate-500">PDF + DOCX</span>
+                    </div>
+
+                    <h3 class="text-xl font-semibold text-brand-navy mb-2 group-hover:text-brand-blue transition-colors">
+                        Social Media Content Bundle
+                    </h3>
+
+                    <p class="text-sm text-slate-600 mb-4 line-clamp-3">
+                        50+ ready-to-use posts, templates, and graphics for Instagram, Facebook, and LinkedIn.
+                    </p>
+
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                        <span class="text-2xl font-bold text-brand-navy">$27</span>
+                        <button class="bg-brand-blue hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded-lg transition-colors text-sm">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="group bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:shadow-lg hover:border-brand-blue transition-all duration-300">
+                    <div class="absolute top-3 right-3">
+                        <span class="px-2 py-1 bg-gradient-to-r from-brand-amber to-amber-600 text-white text-xs font-bold uppercase rounded">Bestseller</span>
+                    </div>
+                    
+                    <div class="w-full h-48 bg-slate-100 rounded-lg mb-4 flex items-center justify-center">
+                        <span class="text-6xl">📊</span>
+                    </div>
+
+                    <div class="flex items-center gap-2 mb-2">
+                        <span class="text-xs text-brand-blue font-medium uppercase">Business</span>
+                        <span class="text-slate-400">•</span>
+                        <span class="text-xs text-slate-500">XLSX + PDF</span>
+                    </div>
+
+                    <h3 class="text-xl font-semibold text-brand-navy mb-2 group-hover:text-brand-blue transition-colors">
+                        Business Plan Templates
+                    </h3>
+
+                    <p class="text-sm text-slate-600 mb-4 line-clamp-3">
+                        Professional templates with financial projections, market analysis, and executive summaries.
+                    </p>
+
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                        <span class="text-2xl font-bold text-brand-navy">$47</span>
+                        <button class="bg-brand-blue hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded-lg transition-colors text-sm">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="group bg-white border border-slate-200 rounded-xl p-5 shadow-sm hover:shadow-lg hover:border-brand-blue transition-all duration-300">
+                    <div class="w-full h-48 bg-slate-100 rounded-lg mb-4 flex items-center justify-center">
+                        <span class="text-6xl">💪</span>
+                    </div>
+
+                    <div class="flex items-center gap-2 mb-2">
+                        <span class="text-xs text-brand-blue font-medium uppercase">Health</span>
+                        <span class="text-slate-400">•</span>
+                        <span class="text-xs text-slate-500">PDF + Video</span>
+                    </div>
+
+                    <h3 class="text-xl font-semibold text-brand-navy mb-2 group-hover:text-brand-blue transition-colors">
+                        Fitness Guide Collection
+                    </h3>
+
+                    <p class="text-sm text-slate-600 mb-4 line-clamp-3">
+                        Complete workout plans, nutrition guides, and meal prep templates for your audience.
+                    </p>
+
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                        <span class="text-2xl font-bold text-brand-navy">$37</span>
+                        <button class="bg-brand-blue hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded-lg transition-colors text-sm">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-brand-navy text-center mb-12">Browse by Category</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Category 1 -->
+                <a href="#" class="group bg-white border-2 border-slate-100 rounded-xl p-6 hover:border-brand-blue hover:shadow-lg transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-brand-blue to-blue-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">💼</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-brand-navy mb-2 group-hover:text-brand-blue transition-colors">Business</h3>
+                    <p class="text-sm text-slate-500">45 products</p>
+                </a>
+
+                <!-- Category 2 -->
+                <a href="#" class="group bg-white border-2 border-slate-100 rounded-xl p-6 hover:border-brand-blue hover:shadow-lg transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-brand-blue to-blue-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">💪</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-brand-navy mb-2 group-hover:text-brand-blue transition-colors">Health</h3>
+                    <p class="text-sm text-slate-500">32 products</p>
+                </a>
+
+                <!-- Category 3 -->
+                <a href="#" class="group bg-white border-2 border-slate-100 rounded-xl p-6 hover:border-brand-blue hover:shadow-lg transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-brand-blue to-blue-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">🧠</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-brand-navy mb-2 group-hover:text-brand-blue transition-colors">Self-Dev</h3>
+                    <p class="text-sm text-slate-500">28 products</p>
+                </a>
+
+                <!-- Category 4 -->
+                <a href="#" class="group bg-white border-2 border-slate-100 rounded-xl p-6 hover:border-brand-blue hover:shadow-lg transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-brand-blue to-blue-600 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">💵</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-brand-navy mb-2 group-hover:text-brand-blue transition-colors">Finance</h3>
+                    <p class="text-sm text-slate-500">21 products</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-brand-navy text-center mb-12">What Our Customers Say</h2>
+            
+            <div class="bg-white border-2 border-slate-100 rounded-xl p-8 shadow-sm">
+                <div class="text-5xl text-brand-emerald mb-4">"</div>
+                
+                <div class="flex gap-1 mb-4">
+                    <span class="text-brand-amber">⭐</span>
+                    <span class="text-brand-amber">⭐</span>
+                    <span class="text-brand-amber">⭐</span>
+                    <span class="text-brand-amber">⭐</span>
+                    <span class="text-brand-amber">⭐</span>
+                </div>
+
+                <p class="text-lg text-slate-700 mb-6 leading-relaxed">
+                    The quality of these PLR products is outstanding. I've been able to launch my info product business in weeks instead of months. The templates are professional and easy to customize.
+                </p>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-brand-blue flex items-center justify-center text-white font-bold text-xl">
+                        S
+                    </div>
+                    <div>
+                        <p class="font-semibold text-brand-navy">Sarah Johnson</p>
+                        <p class="text-sm text-slate-500">Digital Entrepreneur</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-brand-navy to-slate-800 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Get Started?</h2>
+            <p class="text-xl text-slate-300 mb-8">
+                Join thousands of entrepreneurs using our PLR products to build their businesses.
+            </p>
+            <button class="bg-brand-blue hover:bg-blue-600 text-white font-bold px-10 py-4 rounded-lg transition-all duration-200 hover:shadow-xl text-lg">
+                Browse All Products
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- Logo & Description -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg width="40" height="40" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="30" fill="transparent" stroke="#FFFFFF" stroke-width="2"/>
+                            <path d="M38 18L24 36H33L27 50L41 32H33L38 18Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                        <span class="text-xl font-bold tracking-wide">PLR DRIVE</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed">
+                        Premium PLR content for modern entrepreneurs. Quality products you can rebrand and resell.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Products</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Categories</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Licensing</a></li>
+                        <li><a href="#" class="hover:text-brand-blue transition-colors">Refunds</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400 text-sm">© 2025 PLR DRIVE. All rights reserved.</p>
+                <div class="flex gap-6 mt-4 md:mt-0">
+                    <a href="#" class="text-slate-400 hover:text-brand-blue transition-colors text-sm">Privacy Policy</a>
+                    <a href="#" class="text-slate-400 hover:text-brand-blue transition-colors text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
